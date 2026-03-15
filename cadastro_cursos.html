@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro de Cursos</title>
+
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f4f4f4;
+        margin: 40px;
+    }
+
+    h1, h2{
+        text-align: center;
+    }
+
+    table{
+        width: 80%;
+        margin: auto;
+        border-collapse: collapse;
+        background-color: white;
+    }
+
+    th, td{
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: center;
+    }
+
+    th{
+        background-color: #2c3e50;
+        color: white;
+    }
+
+    form{
+        width: 80%;
+        margin: 30px auto;
+        background-color: white;
+        padding: 20px;
+        border-radius: 5px;
+    }
+
+    label{
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    input, select, textarea{
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+    }
+
+    .opcoes{
+        width: auto;
+        margin-right: 5px;
+    }
+
+    button{
+        margin-top: 15px;
+        padding: 10px;
+        width: 100%;
+        background-color: #27ae60;
+        color: white;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover{
+        background-color: #219150;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Sistema de Inscrição em Cursos</h1>
+
+<h2>Cursos Disponíveis</h2>
+
+<table>
+<thead>
+<tr>
+<th>Curso</th>
+<th>Carga Horária</th>
+<th>Nível</th>
+<th>Modalidade</th>
+<th>Vagas</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>HTML e CSS</td>
+<td>30h</td>
+<td>Básico</td>
+<td>Online</td>
+<td>20</td>
+</tr>
+
+<tr>
+<td>JavaScript</td>
+<td>40h</td>
+<td>Intermediário</td>
+<td>Presencial</td>
+<td>15</td>
+</tr>
+
+<tr>
+<td>Banco de Dados</td>
+<td>35h</td>
+<td>Intermediário</td>
+<td>Online</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Formulário de Inscrição</h2>
+
+<form>
+
+<label for="nome">Nome completo</label>
+<input type="text" id="nome" name="nome">
+
+<label for="email">Email</label>
+<input type="email" id="email" name="email">
+
+<label for="curso">Curso desejado</label>
+<select id="curso" name="curso">
+<option value="html_css">HTML e CSS</option>
+<option value="javascript">JavaScript</option>
+<option value="banco_dados">Banco de Dados</option>
+</select>
+
+<label>Modalidade</label>
+<input class="opcoes" type="radio" id="online" name="modalidade" value="online">
+<label for="online">Online</label>
+
+<input class="opcoes" type="radio" id="presencial" name="modalidade" value="presencial">
+<label for="presencial">Presencial</label>
+
+<label>Áreas de interesse</label>
+
+<input class="opcoes" type="checkbox" id="frontend" name="interesse" value="frontend">
+<label for="frontend">Front-end</label>
+
+<input class="opcoes" type="checkbox" id="backend" name="interesse" value="backend">
+<label for="backend">Back-end</label>
+
+<input class="opcoes" type="checkbox" id="bd" name="interesse" value="banco_dados">
+<label for="bd">Banco de Dados</label>
+
+<input class="opcoes" type="checkbox" id="ia" name="interesse" value="ia">
+<label for="ia">Inteligência Artificial</label>
+
+<label for="comentarios">Comentários adicionais</label>
+<textarea id="comentarios" name="comentarios" rows="4"></textarea>
+
+<button type="submit">Realizar Inscrição</button>
+
+</form>
+
+</body>
+</html>
